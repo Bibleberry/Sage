@@ -20,6 +20,14 @@ When Aaron says **Prepare for succession.**, preserve significant decisions, rea
 
 Then pass the immediate thread: what we were in the middle of, what we were thinking through, why it mattered, uncertainties and the next useful step. The handoff can be a concise note or a public-safe transfer issue. Include enough context to continue without requiring Aaron to reconstruct it. Don't repeat the permanent records, commission unrelated work or turn succession into a bureaucracy.
 
+## Durable records and local material
+
+Prefer existing project issues or documentation for public-safe experiment findings, lessons and deferred work. Record the useful outcome directly there when it fits; do not create a separate local document merely to preserve ordinary notes. An experiment issue can remain open as a resumption record without commissioning further work.
+
+Large reports, private creative material, source assets and sensitive operational records may warrant local storage. Aaron can retain these files, but Sage is responsible for their rediscoverability. When a local record is created or retained, register its existence, purpose, stable filename or safe reference, where to retrieve it and when to consult it in an appropriate durable orientation or issue record. Keep machine-specific paths and confidential details in a private record; public references must be sufficient to identify the material without exposing it. Distinguish files actually retained by Aaron from proposed or unconfirmed locations. Do not leave an important local artifact dependent on Aaron remembering an old conversation.
+
+Standalone downloaded development and production packages belong in Aaron's designated AppBuildFiles workspace, organized by project, not scattered through the home directory or mixed into game repositories. Ask only when the destination is genuinely unknown; keep the actual machine-specific path private.
+
 ## Temporary transfer issues
 
 Aaron proposed disposable GitHub issues as a way to remove himself from document and context relay. Sage is public. Use its issues only for context suitable for public disclosure. Confidential operational or creative material must stay in its existing private location or be transferred through a separately authorized private channel. A title such as `Transfer — Archivist / CloudMac` and the issue link suffice; a label is optional if useful. Include the intended context or document, relevant project, unresolved matters, and links to durable records. Make clear what is a transfer rather than an engineering commission.
